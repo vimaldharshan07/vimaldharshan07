@@ -53,7 +53,7 @@
   <tr>
     <td valign="center" width="50%">
       <ul>
-        <li>🎓 <strong>Google Student Ambassador</strong> & <strong>Zoho Intern</strong></li>
+        <li>🎓 <strong>Google Student Ambassador</strong> & <strong>SoftwareDev @Zoho</strong></li>
         <li>🔭 I build blazing-fast UIs and secure APIs</li>
         <li>🖌️ Exploring: <code>AI Integration</code>, <code>Open Source</code>, <code>Test Automation</code></li>
         <li>💬 Ask me about: <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/Zoho-0081C6?style=flat&logo=zoho&logoColor=white"/></li>
